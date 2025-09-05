@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Genre Ratings KNN Classifier</title>
+  <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Genre Ratings KNN Classifier</h1>
+   <div id="controls">
+     <label for="kValue">K:</label>
+     <select id="kValue">
+       <option value="1">1</option>
+       <option value="2">2</option>
+       <option value="3">3</option>
+       <option value="4">4</option>
+       <option value="5">5</option>
+       <option value="6">6</option>
+       <option value="7">7</option>
+     </select>
+     <button id="classifyBtn">Classify</button>
+     <button id="resetBtn">Reset</button>
+   </div>
+   <div id="plot" style="width: 100%; max-width: 800px; height: 500px;"></div>
+   <div id="result"></div>
+   <script src="app.js"></script>
+</body>
+</html>
